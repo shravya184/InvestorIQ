@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+data/
+*.zip
+storage/faiss_index/*
+!storage/faiss_index/.gitkeep
+evals/results_*.json
+.pytest_cache/
+
+.streamlit/secrets.toml
