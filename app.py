@@ -40,7 +40,8 @@ from ui_theme import get_workspace_css
 
 load_dotenv(ROOT_DIR / ".env", override=True)
 
-DEFAULT_DOCS_DIR = ROOT_DIR / "problem_c_deal_qa" / "data" / "deal_pack"
+DEAL_PACK_DIR = ROOT_DIR / "problem_c_deal_qa" / "data" / "deal_pack"
+DEFAULT_DOCS_DIR = DEAL_PACK_DIR if DEAL_PACK_DIR.exists() else ROOT_DIR / "sample_docs"
 DEV_QUESTIONS_PATH = ROOT_DIR / "problem_c_deal_qa" / "data" / "dev_questions.json"
 INDEX_DIR = ROOT_DIR / "storage" / "faiss_index"
 MAX_HISTORY_ITEMS = 25
